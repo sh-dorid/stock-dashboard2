@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-background: #0a0b0d;
+  --color-on-background: #e0e0e0;
+  
+  --color-surface: #0d0f14;
+  --color-surface-dim: #0a0b0d;
+  --color-surface-bright: #15171c;
+  
+  --color-surface-container-lowest: #0a0b0d;
+  --color-surface-container-low: #0d0f14;
+  --color-surface-container: #15171c;
+  --color-surface-container-high: #1a1d23;
+  --color-surface-container-highest: #22252b;
+  
+  --color-on-surface: #e0e0e0;
+  --color-on-surface-variant: #6b7280;
+  
+  --color-outline: #22252b;
+  --color-outline-variant: #2d3139;
+  
+  --color-primary: #3b82f6;
+  --color-on-primary: #ffffff;
+  --color-primary-container: #2563eb;
+  --color-on-primary-container: #ffffff;
+  
+  --color-secondary: #00ff88;
+  --color-on-secondary: #0a0b0d;
+  --color-secondary-container: rgba(0, 255, 136, 0.1);
+  --color-on-secondary-container: #00ff88;
+  
+  --color-error: #ff4d4d;
+  --color-on-error: #0a0b0d;
+  --color-error-container: rgba(255, 77, 77, 0.1);
+  --color-on-error-container: #ff4d4d;
+
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-background);
+    color: var(--color-on-background);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+.glass-card {
+  background-color: #0d0f14;
+  border: 1px solid #22252b;
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
